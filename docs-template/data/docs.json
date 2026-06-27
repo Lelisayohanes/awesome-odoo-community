@@ -1,0 +1,57 @@
+{
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "type": "text",
+      "content": "This is a clean, reusable documentation template built for GitHub Pages. All content is driven by JSON files, making it easy to update and maintain."
+    },
+    {
+      "id": "installation",
+      "title": "Installation",
+      "type": "steps",
+      "content": [
+        "Clone or download this template",
+        "Customize the JSON data files",
+        "Deploy to GitHub Pages"
+      ]
+    },
+    {
+      "id": "features",
+      "title": "Features",
+      "type": "list",
+      "content": [
+        "Data-driven from JSON files",
+        "Responsive design",
+        "Fixed sidebar navigation",
+        "Active section highlighting",
+        "Smooth scrolling",
+        "Code blocks with syntax highlighting"
+      ]
+    },
+    {
+      "id": "example-code",
+      "title": "Example Code",
+      "type": "code",
+      "language": "bash",
+      "content": "# Install dependencies\nnpm install\n\n# Start development server\nnpm start"
+    },
+    {
+      "id": "features-table",
+      "title": "Feature Status",
+      "type": "table",
+      "headers": ["Feature", "Status", "Notes"],
+      "rows": [
+        ["Data-driven JSON", "Complete", "Core functionality"],
+        ["Responsive layout", "Complete", "Mobile-first design"],
+        ["Search", "Pending", "Future enhancement"]
+      ]
+    },
+    {
+      "id": "usage",
+      "title": "Usage",
+      "type": "text",
+      "content": "To use this template, simply edit the JSON files in the data/ directory. No need to modify HTML, CSS, or JavaScript unless you want to change the template itself."
+    }
+  ]
+}
